@@ -9,6 +9,4 @@ import Foundation
 
 struct JumperModel {
 
-    var score: Int = 0
-
 }
