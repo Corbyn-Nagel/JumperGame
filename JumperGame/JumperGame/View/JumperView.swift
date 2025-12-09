@@ -8,6 +8,8 @@
 import SwiftUI
 
 struct JumperView: View {
+
+    @State private var viewModel = JumperVM()
     var body: some View {
        
     }

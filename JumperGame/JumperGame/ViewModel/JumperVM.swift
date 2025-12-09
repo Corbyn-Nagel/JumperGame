@@ -9,5 +9,8 @@ import Observation
 
 @Observable
 class JumperVM {
-    
+
+    func move() {
+        jumperModel.move()
+    }
 }

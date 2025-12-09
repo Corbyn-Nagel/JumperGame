@@ -42,4 +42,8 @@ struct JumperModel {
     private func frogFallingOffScreen() -> Bool {
         frog.position.y < 0
     }
+
+    mutating func move() {
+        frog.move()
+    }
 }
